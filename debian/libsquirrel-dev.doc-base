@@ -1,0 +1,9 @@
+Document: libsquirrel-dev
+Title: Squirrel 3 programming language API documentation
+Author: Alberto Demichelis
+Abstract: This manual documents the standard library and API for the
+ Squirrel 3 programming language.
+Section: Programming
+
+Format: PDF
+Files: /usr/share/doc/libsquirrel-dev/stdlib.pdf
