@@ -1,0 +1,2 @@
+# False positive
+spelling-error-in-binary usr/lib/*/libsqstdlib3.so.0.0.0 writen written
